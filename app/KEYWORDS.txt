@@ -1,0 +1,5 @@
+Pixel Runner: Endless Running Adventure
+
+A fast-paced retro pixel art game where you jump through an endless obstacle course. Features smooth animations, particle effects, progressive difficulty, and immersive sound. Simple controls, addictive gameplay, and local high score tracking. No internet required!
+
+Keywords: pixel art, endless runner, retro game, jump, obstacle, casual, arcade, high score, offline game
